@@ -4,7 +4,7 @@ OSAP is an open, vendor-neutral specification licensed under [**MITNC-1.0**](htt
 
 ## How Changes Work (Open RFC Process)
 
-1. **Spec proposals:** Open an Issue or Pull Request modifying `spec/OSAP-v1.0.md` and the corresponding Draft 2020-12 schema under `schemas/`.
+1. **Spec proposals:** Open an Issue or Pull Request modifying the current version in `spec/` (now `OSAP-v1.3.md`) and the corresponding Draft 2020-12 schema under `schemas/`.
 2. **Backward compatibility:** Additive optional fields increment minor versions (`1.x`). Breaking changes to required fields or security invariants require a major version (`2.0`) and RFC review.
 3. **Conformance tests ship with spec changes:** Every new normative requirement (`MUST` / `MUST NOT`) must include an automated check in `conformance/osap_verify.py` and a unit test in `conformance/test_conformance.py`.
 4. **No vendor lock-in:** Specifications and schemas must remain cloud-neutral and vendor-neutral across Azure, AWS, GCP, Kubernetes, and on-premises environments.
