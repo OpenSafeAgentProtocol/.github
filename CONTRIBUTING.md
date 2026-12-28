@@ -1,4 +1,4 @@
-# Contributing to the Open Support Agent Protocol (OSAP)
+# Contributing to the Open Safe Agent Protocol (OSAP)
 
 OSAP is an open, vendor-neutral specification licensed under **Apache 2.0**. Contributions from enterprise security teams, SRE practitioners, and AI agent vendors are welcome.
 
