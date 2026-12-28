@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/OpenSafeAgentProtocol/specification/blob/main/spec/OSAP-v1.3.md"><img src="https://img.shields.io/badge/Spec-OSAP%20v1.3-2563eb?style=flat" alt="Spec v1.3" /></a>
-  <a href="https://github.com/OpenSafeAgentProtocol/specification/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-475569?style=flat" alt="Apache 2.0" /></a>
+  <a href="https://github.com/OpenSafeAgentProtocol/specification/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-475569?style=flat" alt="MITNC-1.0" /></a>
   <a href="https://github.com/OpenSafeAgentProtocol/conformance"><img src="https://img.shields.io/badge/Conformance-Level%201%20%7C%202%20%7C%203-059669?style=flat" alt="Conformance" /></a>
   <a href="https://github.com/OpenSafeAgentProtocol/examples"><img src="https://img.shields.io/badge/Examples-Agent%20SDKs-4f46e5?style=flat" alt="Examples" /></a>
 </p>
@@ -120,7 +120,7 @@ python conformance/osap_verify.py control-plane https://casezero.io --level 3
 |---|---|
 | [`specification`](https://github.com/OpenSafeAgentProtocol/specification) | Normative **OSAP v1.3** agent wire spec, OpenAPI 3.1, 11 MCP `tools/list` definitions, normative error codes, 10 Draft 2020-12 JSON Schemas, and docs site. |
 | [`conformance`](https://github.com/OpenSafeAgentProtocol/conformance) | Zero-dependency `osap-verify` CLI (`manifest`, `endpoint`, `control-plane`, `receipt`, `permit`, `usage`, `operation`), unit tests, and reusable GitHub Action. |
-| [`python-sdk`](https://github.com/OpenSafeAgentProtocol/python-sdk) | Zero-dependency Apache-2.0 Python client SDK (`OSAPClient`) and drop-in timed-HMAC kill-switch sidecar. |
+| [`python-sdk`](https://github.com/OpenSafeAgentProtocol/python-sdk) | Zero-dependency Python client SDK (`OSAPClient`) and drop-in timed-HMAC kill-switch sidecar. |
 | [`typescript-sdk`](https://github.com/OpenSafeAgentProtocol/typescript-sdk) | Zero-dependency TypeScript / Node.js 20+ client SDK (`@opensafeagentprotocol/sdk`) with cross-language SHA-256 parity. |
 | [`csharp-sdk`](https://github.com/OpenSafeAgentProtocol/csharp-sdk) | Zero-dependency .NET / C# client SDK (`OpenSafeAgentProtocol.Sdk`) for Microsoft Agent Framework, Semantic Kernel, and Azure Functions. |
 | [`examples`](https://github.com/OpenSafeAgentProtocol/examples) | 4 runnable agent-side samples: **Microsoft Foundry**, **LangGraph**, **AWS Bedrock**, and **3rd-Party Webhook Sidecar**. |
@@ -129,5 +129,5 @@ python conformance/osap_verify.py control-plane https://casezero.io --level 3
 
 ## Governance & Reference Implementation
 
-* **License:** Apache 2.0 — open RFC process across all repositories (see [CONTRIBUTING.md](https://github.com/OpenSafeAgentProtocol/.github/blob/main/CONTRIBUTING.md) and [SECURITY.md](https://github.com/OpenSafeAgentProtocol/.github/blob/main/SECURITY.md)).
+* **License:** [MITNC-1.0](https://github.com/OpenSafeAgentProtocol/specification/blob/main/LICENSE) — MIT-style rights for everyone except Anthropic, PBC and its affiliates, source-available and not OSI-approved; copies released under Apache 2.0 before stay under it. Open RFC process across all repositories (see [CONTRIBUTING.md](https://github.com/OpenSafeAgentProtocol/.github/blob/main/CONTRIBUTING.md) and [SECURITY.md](https://github.com/OpenSafeAgentProtocol/.github/blob/main/SECURITY.md)).
 * **Founding Maintainer & Reference Control Plane:** [**CaseZero**](https://casezero.io) ([`@casezeroio`](https://github.com/casezeroio)) — implements the OSAP v1.0 Level 3 Reference Control Plane (`GET https://casezero.io/.well-known/support-agent.json`). Independent control planes, agents, and conformance reports are welcome via PR.

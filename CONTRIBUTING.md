@@ -1,6 +1,6 @@
 # Contributing to the Open Safe Agent Protocol (OSAP)
 
-OSAP is an open, vendor-neutral specification licensed under **Apache 2.0**. Contributions from enterprise security teams, SRE practitioners, and AI agent vendors are welcome.
+OSAP is an open, vendor-neutral specification licensed under [**MITNC-1.0**](https://github.com/OpenSafeAgentProtocol/specification/blob/main/LICENSE). By contributing, you agree that your contribution is under this license. Contributions from enterprise security teams, SRE practitioners, and AI agent vendors are welcome.
 
 ## How Changes Work (Open RFC Process)
 
