@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="Figure 1: OSAP v1.0 Protocol Layering">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="Figure 1: OSAP Protocol Layering">
   <rect width="920" height="340" rx="8" fill="#ffffff" stroke="#e4e4e7" stroke-width="1"/>
 
   <!-- Header -->
@@ -8,7 +8,7 @@
 
   <!-- Layer 4: OSAP (clean editorial cobalt blue, zero gradients) -->
   <rect x="36" y="92" width="848" height="72" rx="6" fill="#1d4ed8"/>
-  <text x="56" y="118" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">OSAP v1.0 — Safe Actuation, Fencing &amp; Incident Continuity</text>
+  <text x="56" y="118" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">OSAP — Safe Actuation, Fencing &amp; Incident Continuity</text>
   <text x="864" y="118" text-anchor="end" fill="#bfdbfe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">PRODUCTION CONTROL LAYER</text>
   <text x="56" y="144" fill="#dbeafe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">osap.action.propose · fence_version · 403 CONTAINED · Continuity Capsule · Trust Receipt</text>
 

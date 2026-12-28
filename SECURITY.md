@@ -2,7 +2,7 @@
 
 ## Threat Model Summary
 
-OSAP v1.0 is explicitly designed to mitigate the following production agentic threat classes (aligned with **NIST AI 100-2 E2025** and **OWASP Agentic Top 10**):
+OSAP is explicitly designed to mitigate the following production agentic threat classes (aligned with **NIST AI 100-2 E2025** and **OWASP Agentic Top 10**):
 
 1. **Cross-Agent Impersonation / Confused Deputy:** Mitigated via per-agent OIDC workload identity or per-agent HMAC + timestamp + nonce with strict `authenticated_caller == agent_key` enforcement.
 2. **Unauthorized Production Mutation / Raw Shell Escalation:** Mitigated via Zero Direct Cloud Write + propose-only typed capability schemas + zero self-approval (`self_approval_permitted: false`).

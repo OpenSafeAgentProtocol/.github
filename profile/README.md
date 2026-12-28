@@ -4,7 +4,7 @@
 
 <h1 align="center">Open Safe Agent Protocol (OSAP v1.3)</h1>
 
-<p align="center"><strong>Rules for how AI agents change real systems: approved, one at a time, and never repeated blindly.</strong><br />Formerly the Open Support Agent Protocol. Only the name changed: API paths, tools and manifests stay the same.</p>
+<p align="center"><strong>Rules for how AI agents change real systems: approved, one at a time, and never repeated blindly.</strong></p>
 
 <p align="center">
   <strong>MCP gives agents hands. A2A gives agents a voice. OSAP defines the open agent-side wire contract for per-agent identity, propose-only actions, single-writer leases, and kill-switch compliance in production.</strong>
@@ -23,9 +23,9 @@
 
 Modern IT and SRE teams run **heterogeneous fleets of Support & SRE agents** across **Microsoft Foundry**, **Azure SRE Agent**, **AWS Bedrock**, **Google Vertex/ADK**, third-party AI SRE tools, and internal LangGraph/CrewAI bots.
 
-Horizontal standards like **MCP** and **A2A** standardize *how* agents call tools and exchange messages. **OSAP v1.0** defines the **agent-facing safety contract** layered on top so any agent can plug into an enterprise governance control plane without custom glue:
+Horizontal standards like **MCP** and **A2A** standardize *how* agents call tools and exchange messages. **OSAP** defines the **agent-facing safety contract** layered on top so any agent can plug into an enterprise governance control plane without custom glue:
 
-| Operational Risk | What Goes Wrong Without OSAP | How the OSAP v1.0 Wire Contract Addresses It |
+| Operational Risk | What Goes Wrong Without OSAP | How the OSAP Wire Contract Addresses It |
 |---|---|---|
 | **1. Multi-Agent Collisions** | Multiple agents pass IAM checks and act on the same service concurrently. | Serialized **single-writer leases** + monotonic **`fence_version`** (`409 LOCK_CONFLICT` / `409 STALE_FENCE`). |
 | **2. Standing Cloud Write Keys** | Giving LLM agents Contributor / IAM write roles or raw shell access expands blast radius. | **Zero Direct Cloud Write:** agents declare `write_posture: "zero_direct_write"` and submit typed **`osap.action.propose`** payloads (`self_approval_permitted: false`, `403 RAW_SHELL_FORBIDDEN`). |
@@ -79,7 +79,7 @@ v1.0 agents stay compliant. [Read what v1.1 adds](https://github.com/OpenSafeAge
 ## Agent-to-Control-Plane Wire Boundary
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/OpenSafeAgentProtocol/.github/main/assets/agent-wire-boundary.svg" alt="OSAP v1.0 Agent-to-Control-Plane Wire Boundary" width="100%" />
+  <img src="https://raw.githubusercontent.com/OpenSafeAgentProtocol/.github/main/assets/agent-wire-boundary.svg" alt="OSAP Agent-to-Control-Plane Wire Boundary" width="100%" />
 </p>
 
 ---
